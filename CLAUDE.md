@@ -5,18 +5,22 @@ This file provides guidance for AI assistants (like Claude) working with this co
 ## Project Overview
 
 **Repository:** Claud-Code
-**Type:** New/Empty Repository
-**Status:** Initial Setup
+**Type:** MCP Server for Email Processing
+**Status:** Active Development
 
-This repository is currently in its initial setup phase. As the project develops, this document should be updated to reflect the actual codebase structure, conventions, and workflows.
+This repository contains a local MCP (Model Context Protocol) server that allows Claude Code to read Outlook `.msg` and `.eml` email files, including attachments.
 
 ## Repository Structure
 
 ```
 Claud-Code/
 ├── .git/                 # Git version control
+├── .mcp.json             # MCP server configuration for Claude Code
 ├── CLAUDE.md             # This file - AI assistant guidelines
-└── (additional files to be added)
+└── email_server/
+    ├── server.py          # MCP server - email reading tools
+    ├── requirements.txt   # Python dependencies
+    └── README.md          # Setup and usage instructions
 ```
 
 ## Development Workflow

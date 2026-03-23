@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "email-reader": {
+      "command": "python3",
+      "args": ["email_server/server.py"]
+    }
+  }
+}

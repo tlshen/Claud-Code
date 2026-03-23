@@ -1,0 +1,3 @@
+fastmcp>=2.0.0
+msg-parser>=1.2.0
+chardet>=5.0.0
